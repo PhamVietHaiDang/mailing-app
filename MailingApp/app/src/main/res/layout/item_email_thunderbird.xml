@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="0dp"
+    app:cardElevation="1dp"
+    app:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="@color/card_background">
+
+        <!-- Checkmark for selection (initially hidden) -->
+        <ImageView
+            android:id="@+id/imageCheckmark"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/checkbox_off_background"
+            android:layout_marginEnd="8dp"
+            android:visibility="gone"
+            android:contentDescription="Select" />
+
+        <!--Ava ng gửi mail-->
+        <TextView
+            android:id="@+id/textAvatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:gravity="center"
+            android:text="JD"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@color/thunderbird_blue"
+            android:layout_marginEnd="12dp" />
+
+        <!-- Content Mail có j-->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- ng gửi+tgian+star (star làm sau,lười) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- tên ng gửi-->
+                <TextView
+                    android:id="@+id/textSender"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="John Doe"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Time -->
+                <TextView
+                    android:id="@+id/textTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="10:30 AM"
+                    android:textColor="@color/text_tertiary"
+                    android:textSize="12sp" />
+
+                <!-- Star -->
+                <ImageView
+                    android:id="@+id/imageStar"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@android:drawable/btn_star_big_off"
+                    android:layout_marginStart="8dp"
+                    android:contentDescription="Star" />
+
+            </LinearLayout>
+
+            <!-- Subject thư -->
+            <TextView
+                android:id="@+id/textSubject"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Project Meeting Tomorrow"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/textPreview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginTop="2dp" />
+
+            <!-- Labels với Attachments đính kèm -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="4dp">
+
+                <!-- Icon đính kèm (đhs bug,đang tìm)-->
+                <ImageView
+                    android:id="@+id/imageAttachment"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@android:drawable/ic_menu_save"
+                    android:layout_marginEnd="8dp"
+                    android:contentDescription="Attachment"
+                    android:visibility="gone" />
+
+                <!-- Tag của thư (làm sau) -->
+                <TextView
+                    android:id="@+id/textLabels"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Work"
+                    android:textSize="10sp"
+                    android:textColor="@color/thunderbird_blue"
+                    android:background="@color/unread_background"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="2dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:id="@+id/primary_group">
+        <item
+            android:id="@+id/nav_inbox"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Inbox"
+            android:checked="true" />
+
+        <item
+            android:id="@+id/nav_unread"
+            android:icon="@android:drawable/ic_menu_day"
+            android:title="Unread" />
+
+        <item
+            android:id="@+id/nav_starred"
+            android:icon="@android:drawable/btn_star"
+            android:title="Starred" />
+    </group>
+
+    <group android:id="@+id/secondary_group">
+        <item
+            android:id="@+id/nav_drafts"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Drafts" />
+
+        <item
+            android:id="@+id/nav_sent"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Sent" />
+
+        <item
+            android:id="@+id/nav_archive"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="Archive" />
+
+        <item
+            android:id="@+id/nav_trash"
+            android:icon="@android:drawable/ic_menu_delete"
+            android:title="Trash" />
+    </group>
+
+    <group android:id="@+id/labels_group">
+        <item android:title="Labels">
+            <menu>
+                <item
+                    android:id="@+id/nav_label_work"
+                    android:title="Work" />
+
+                <item
+                    android:id="@+id/nav_label_personal"
+                    android:title="Personal" />
+
+                <item
+                    android:id="@+id/nav_label_important"
+                    android:title="Important" />
+            </menu>
+        </item>
+    </group>
+
+</menu>

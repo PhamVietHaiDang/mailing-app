@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/selectionToolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="@color/thunderbird_blue"
+    android:orientation="horizontal"
+    android:paddingHorizontal="8dp"
+    android:visibility="gone"
+    android:gravity="center_vertical"
+    android:elevation="4dp">
+
+    <!-- Cancel Button (X) on Left -->
+    <ImageButton
+        android:id="@+id/btnCancel"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?android:attr/selectableItemBackground"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:contentDescription="Cancel selection"
+        android:tint="@android:color/white"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Selection Count -->
+    <TextView
+        android:id="@+id/textSelectionCount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="0 selected"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Action Buttons on Right -->
+    <Button
+        android:id="@+id/btnArchive"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:text="Archive"
+        android:textSize="12sp"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:text="Delete"
+        android:textSize="12sp"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnMarkRead"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:text="Mark Read"
+        android:textSize="12sp"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
